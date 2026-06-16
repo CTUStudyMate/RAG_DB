@@ -1,0 +1,1 @@
+# gate check: netstat -ano | findstr :5435
